@@ -20,7 +20,7 @@ class _RegisterScreenState extends State<RegisterScreen> {
 
   FirebaseAuth auth = FirebaseAuth.instance;
 
-  // REHISTER NOW METHOD
+  // REGISTER NOW METHOD
   void registerNow() async {
     setState(() {
       loading = true;

@@ -1,4 +1,5 @@
 import 'package:firebase_auth/firebase_auth.dart';
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutterfirebaseauth/froget_password_screen.dart';
 import 'package:flutterfirebaseauth/home_screen.dart';
@@ -191,6 +192,22 @@ class _LoginScreenState extends State<LoginScreen> {
                         ),
                       ),
                     ],
+                  ),
+                  GestureDetector(
+                    onTap: () {},
+                    child: Container(
+                      margin: EdgeInsets.symmetric(
+                        horizontal: 110,
+                        vertical: 20,
+                      ),
+                      padding: EdgeInsets.all(6),
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(20),
+                        border: Border.all(color: Colors.grey),
+                        color: Colors.transparent,
+                      ),
+                      child: Center(child: Text('Continue with Google')),
+                    ),
                   ),
                 ],
               ),
